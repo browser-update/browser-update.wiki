@@ -1,0 +1,16 @@
+#An introduction on how to translate browser-update.org
+
+Browser-update.org can be translated using [http://en.wikipedia.org/wiki/Gettext gettext] tools.
+
+You can translate the following files:
+  * highest priority: [https://github.com/josselex/browser-update/blob/master/lang/update.pot update.pot] for the notification and the update page (so everything a normal user who needs to update its browser sees) [https://browser-update.org/update-browser.html page].
+  * medium priority: [https://github.com/josselex/browser-update/blob/master/lang/site.pot site.pot] for the rest of the page, with explanations about the project browser-update and so on. [https://browser-update.org/index.html page].
+  * optional: [https://github.com/josselex/browser-update/blob/master/lang/customize.pot customize.pot] the page explaining how to customize [https://browser-update.org/customize.html page]
+
+To translate the template(s) into your language, you need to load it in a .po file editor, like [http://www.poedit.net/ Poedit] or [http://gorm.po.dk/ Gorm]
+
+
+After you've created the .po file for your language, just send it to one of the [http://code.google.com/p/browser-update/people/list project owners] or [https://code.google.com/p/browser-update/issues/entry add a new bug report]. Also send the *name of your language* that should appear in the menu on the site.
+
+
+The .po files for already started translations can be found [http://code.google.com/p/browser-update/source/browse/#svn/trunk/lang here].
