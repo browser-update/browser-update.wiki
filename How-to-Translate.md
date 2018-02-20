@@ -1,4 +1,6 @@
-Browser-update.org can be easily translated using the [crowdin online translation tool](https://crowdin.com/project/browser-update). [Learn how to translate](https://crowdin.com/page/quick-start). 
+Browser-update.org can be easily translated using the [crowdin online translation tool](https://crowdin.com/project/browser-update).
+
+[Quick start explanation how to use it](https://crowdin.com/page/quick-start). 
 
 You can translate the following files:
   * highest priority: "update.pot "for the notification and the update page (so everything a normal user who needs to update its browser sees) [page](https://browser-update.org/update-browser.html).
