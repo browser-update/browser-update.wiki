@@ -10,8 +10,8 @@ $buoop = {
 ```
 Markdown | Less | Note
 --- | --- | ---
-e | Edge | Falls back to "i" when omitted
-i | Internet Explorer | Falls back to "e" when omitted
+e | Edge | Falls back to value specified in "i" when omitted
+i | Internet Explorer | Falls back to value specified in "e" when omitted
 c | Chrome
 f | Firefox
 o | Opera
