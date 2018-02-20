@@ -1,5 +1,3 @@
-An introduction on how to translate browser-update.org
-
 Browser-update.org can be easily translated using the [crowdin online translation tool](https://crowdin.com/project/browser-update). [Learn how to translate](https://crowdin.com/page/quick-start). 
 
 You can translate the following files:
