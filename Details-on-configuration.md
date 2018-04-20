@@ -24,3 +24,12 @@ ios | iOS browser | Falls back to "s" when omitted
 samsung | Samsung Internet (Android) 
 
 You can omit the configuration and it will fall back to a default. 
+
+Version history comparison uses semantic version comparison:
+e.g.
+"2.10">"2.1"
+
+use quotes around the version to clarify that 2.10 is not 2.1
+
+You can also notify build versions.
+Be sure to use quotes in this case as it is no valid floating point number e.g c:"67.0.3396.12"
