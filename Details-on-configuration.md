@@ -23,7 +23,9 @@ $buoop = {
 This means for example that Firefox ("f") 58 is required on the site and all verions before 58 (<58) will be notified.
 
 Negative numbers specify how many versions behind the current version are required.
+
 E.g. s:-1 means Safari version 10.1 is needed if latest version ist 11.1
+
 0 means the latest version is needed.
 
 
