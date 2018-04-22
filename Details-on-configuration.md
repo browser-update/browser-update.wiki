@@ -20,7 +20,7 @@ $buoop = {
 }
 ```
 
-This means for example that chrome ("c") 64 is required on the site and all chrome verions < 64 will be notified.
+This means for example that Firefox ("f") 58 is required on the site and all verions before 58 (<58) will be notified.
 
 Key| Browser | Note
 --- | --- | ---
