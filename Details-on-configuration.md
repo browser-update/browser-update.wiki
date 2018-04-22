@@ -1,15 +1,15 @@
 # Configure browser versions to notify
 
-By passing the associative array "notify" you can specify the versions to notify:
+By passing the object "required" you can specify the versions to notify:
 e.g. 
 
 ```javascript
 $buoop = {
-    notify:{e:16,f:58,o:51,o_a:45,s:11,c:64,y:18.1,v:1.14,uc:11.5,samsung:7.0}
+    required:{e:16,f:58,o:51,o_a:45,s:11,c:64,y:18.1,v:1.14,uc:11.5,samsung:7.0}
 }
 ```
 
-This means for example that chrome ("c") 64 and below will be notified
+This means for example that chrome ("c") 64 is required on the site and all chrome verions < 64 will be notified.
 
 Key| Browser | Note
 --- | --- | ---
@@ -28,11 +28,12 @@ samsung | Samsung Internet (Android)
 
 You can omit the configuration and it will fall back to a default. 
 
-Version history comparison uses semantic version comparison:
+Version history comparison uses "semantic version" comparison:
 e.g.
 "2.10">"2.1"
 
 use quotes around the version to clarify that 2.10 is not 2.1
 
-You can also notify build versions.
-Be sure to use quotes in this case as it is no valid floating point number e.g c:"67.0.3396.12"
+You can also notify build versions:
+Be sure to use quotes in this case as it is no valid floating point number 
+e.g c:"67.0.3396.12"
