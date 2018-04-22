@@ -10,7 +10,7 @@ $buoop = {
         f:58,
         o:51,
         o_a:45,
-        s:11,
+        s:-1,
         c:"67.0.3396.12",
         y:18.1,
         v:"1.10",
@@ -21,6 +21,10 @@ $buoop = {
 ```
 
 This means for example that Firefox ("f") 58 is required on the site and all verions before 58 (<58) will be notified.
+
+Negative numbers specify how many versions behind the current version are required.
+0 means the latest version is needed.
+
 
 Key| Browser | Note
 --- | --- | ---
