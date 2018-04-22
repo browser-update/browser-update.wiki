@@ -36,6 +36,7 @@ i | Internet Explorer | Falls back to value specified in "e" when omitted
 c | Chrome
 f | Firefox
 o | Opera
+o_a | Opera (Android)
 s | Safari
 c | Chrome
 y | Yandex Browser
