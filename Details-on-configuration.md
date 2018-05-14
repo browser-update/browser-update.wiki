@@ -62,5 +62,5 @@ The option `insecure: true` means that all browser that are severely insecure ge
 "Severly insecure" means that the browser has security issues that allow remote code execution and similar stuff, and that they are being actively exploited on the internet.
 
 ## Notifying "unsupported" browsers
-The option `unsupported: true` means that all browser versions that are not supplied with updates any more get notified.
-Usually this is all but the latest version of the browser. Exceptions are Internet Explorer 11 and Firefox Long term support releases, which are still supported but are not the latest version.
+The option `unsupported: true` means that additionally to the browsers you set, also all browser versions that are not supplied with updates by the vendor any more get notified.
+Usually this is all but the latest version of the browser. Exceptions are Internet Explorer 11 and Firefox Long term support releases, which are still supported but are not the latest version. 
