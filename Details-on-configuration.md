@@ -38,7 +38,6 @@ f | Firefox
 o | Opera
 o_a | Opera (Android)
 s | Safari
-c | Chrome
 y | Yandex Browser
 v | Vivaldi
 uc | UC Browser
