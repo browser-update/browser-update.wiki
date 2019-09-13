@@ -28,6 +28,7 @@ E.g. s:-1 means Safari version 10.1 is needed if latest version ist 11.1
 
 0 means the latest version is needed.
 
+## Browsers
 
 Key| Browser | Note
 --- | --- | ---
@@ -63,3 +64,32 @@ The option `insecure: true` means that all browser that are severely insecure ge
 ## Notifying "unsupported" browsers
 The option `unsupported: true` means that additionally to the browsers you set, also all browser versions that are not supplied with updates by the vendor any more get notified.
 Usually this is all but the latest version of the browser. Exceptions are Internet Explorer 11 and Firefox Long term support releases, which are still supported but are not the latest version. 
+
+# Custom text
+
+You can use a custom text message by specifying the parts of the message that get presented to users:
+
+```javascript
+$buoop = {
+    text: {
+       'msg':'Your web browser ({brow_name}) is out of date.',
+       'msgmore': 'Update your browser for more security, speed and the best experience on this site.', 
+       'bupdate': 'Update browser', 
+       'bignore': 'Ignore',
+       'remind': 'You will be reminded in {days} days.',
+       'bnever': 'Never show again'  
+    }
+}
+```
+
+if you want to have a message for a special browser use `test_for_x` where `x` is the id of the browser (see [Browsers](#Browsers))
+
+This will for example show a different message for Internet Explorer
+```javascript
+$buoop = {
+    text_for_i: {
+       'msg':'Your browser ({brow_name}) is so damn old! Internet Explorer is not supported anymore.',
+       'msgmore': 'Update your browser as soon as possible.', 
+    }
+}
+```
