@@ -94,7 +94,7 @@ This will for example show a different message for Internet Explorer
 $buoop = {
     text_for_i: {
        'msg':'Your browser ({brow_name}) is so damn old! Internet Explorer is not supported anymore.',
-       'msgmore': 'Update your browser as soon as possible to use this site.', 
+       'msgmore': 'Update your browser as soon as possible to use this site.'
     }
 }
 ```
