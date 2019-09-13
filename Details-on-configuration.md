@@ -82,14 +82,19 @@ $buoop = {
 }
 ```
 
-if you want to have a message for a special browser use `test_for_x` where `x` is the id of the browser (see [Browsers](#Browsers))
+![](https://browser-update.org/static/img/bar-screenshot.png)
+![](https://browser-update.org/static/img/bar-screenshot-never-show.png)
+
+## Different messages depening on browser
+
+If you want to have a message for a special browser use `test_for_x` where `x` is the id of the browser (see [Browsers](#Browsers))
 
 This will for example show a different message for Internet Explorer
 ```javascript
 $buoop = {
     text_for_i: {
        'msg':'Your browser ({brow_name}) is so damn old! Internet Explorer is not supported anymore.',
-       'msgmore': 'Update your browser as soon as possible.', 
+       'msgmore': 'Update your browser as soon as possible to use this site.', 
     }
 }
 ```
