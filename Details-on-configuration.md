@@ -1,5 +1,5 @@
-This is a more detailed information on configuring the browser-update.org notification script in addition to the
-[Customize and Test documentation](http://browser-update.org/customize.html).
+This is a more detailed documetation on configuring the browser-update.org notification script in addition to the
+[Customize and Test documentation page](http://browser-update.org/customize.html).
 
 # Configure browser versions to notify
 
