@@ -1,3 +1,6 @@
+This is a more detailed information on configuring the browser-update.org notification script in addition to the
+[Customize and Test documentation](http://browser-update.org/customize.html).
+
 # Configure browser versions to notify
 
 By passing the object "required" you can specify the versions to notify:
