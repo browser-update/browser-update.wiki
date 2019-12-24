@@ -1,4 +1,4 @@
-This is a more detailed documetation on configuring the browser-update.org notification script in addition to the
+This is more detailed documentation on configuring the browser-update.org notification script in addition to the
 [Customize and Test documentation page](http://browser-update.org/customize.html).
 
 # Configure browser versions to notify
@@ -23,9 +23,9 @@ $buoop = {
 }
 ```
 
-This means for example that Firefox ("f") 58 is required on the site and all verions before 58 (<58) will be notified.
+This means for example that Firefox ("f") 58 is required on the site and all versions before 58 (<58) will be notified.
 
-Negative numbers specify how many versions behind the current version are required.
+Negative numbers specify how many versions behind the latest version are required.
 
 E.g. s:-1 means Safari version 10.1 is needed if latest version ist 11.1
 
