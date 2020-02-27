@@ -1,4 +1,4 @@
-These Niche Browsers with small marketshare (<0.1%) get ignored.
+These Bots, Niche Browsers with small marketshare (<0.1%) or Systems that cannot be updated are whitelisted.
 
 | Name| Detection Pattern | Type | added | User agent string |
 | ------------- |-------------| ----- |-----|-----|
