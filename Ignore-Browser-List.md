@@ -8,3 +8,5 @@ These Bots, Niche Browsers with small marketshare (<0.1%) or Systems that cannot
 |Brave|Brave|10.10.19|Temporary||
 |google page speed|chrome-lighthouse|10.10.19|Bot||
 |Firefox Focus|Focus|19.12.18|Temporary||
+
+List incomplete yet, see [update.js](../blob/master/scripts/update.js#L16) for all patterns.
