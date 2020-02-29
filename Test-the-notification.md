@@ -30,6 +30,5 @@ These are some possible reasons why the message might not show up:
 * Actually, the notification was shown, but it is only shown once every 24 hours (see [above|#problem-the-message-is-not-shown-in-a-browser-as-expected]
 * The configuration is not set to notify the particular browser, see [[Details on configuration]].
 * The browser is some fringe browser (<0.1% market share) that will not be notified because either users know what they do or they cannot update anyway.
-* Your browser somehow blocks access to the script.
-* You have some error in your code.
-* You have some tracking prevention / adblock that erroneously blocks the script.
+* Your browser somehow blocks access to the script (e.g. You have some tracking prevention / adblock that erroneously blocks the script.)
+* You have some error in your code, check the console.
