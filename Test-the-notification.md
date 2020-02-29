@@ -2,7 +2,7 @@ Here you can find more detailed information how to test and debug the browser-up
 
 # Problem: The message is not shown in a browser as expected.
 
-Most probably the message does show up, but you missed it and the next time you reload the page  it is not shown, because by default the message only appears once every 24 hours in order not to annoy visitors (this can be [configured](https://browser-update.org/customize.html) with the `reminder` option). This is done by setting a cookie (non-tracking!!) that the user already has seen the message. 
+Most probably the message does show up, but you missed it and the next time you reload the page  it is not shown, because by default the message only appears once every 24 hours in order not to annoy visitors (this can be [configured](https://browser-update.org/customize.html) with the `reminder` option). This is done by setting a cookie (non-tracking!!) that the user already has seen the message. To circumvent this clear the cookies or try the workaround below.
 
 ## Ignore the cookie
 
