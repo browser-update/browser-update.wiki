@@ -62,7 +62,7 @@ e.g c:"67.0.3396.12"
 
 ## Notifying "insecure" browsers
 The option `insecure: true` means that all browser that are severely insecure get notified.
-"Severly insecure" means that the browser has security issues that allow remote code execution and similar stuff, and that they are being actively exploited on the internet.
+"Severely insecure" means that the browser has security issues that allow remote code execution and similar stuff, and that they are being actively exploited on the internet.
 
 ## Notifying "unsupported" browsers
 The option `unsupported: true` means that additionally to the browsers you set, also all browser versions that are not supplied with updates by the vendor any more get notified.
@@ -88,9 +88,9 @@ $buoop = {
 ![](https://browser-update.org/static/img/bar-screenshot.png)
 ![](https://browser-update.org/static/img/bar-screenshot-never-show.png)
 
-## Different messages depening on browser
+## Different messages depending on browser
 
-If you want to have a message for a special browser use `test_for_x` where `x` is the id of the browser (see [Browsers](#Browsers))
+If you want to have a message for a special browser use `text_for_x` where `x` is the id of the browser (see [Browsers](#Browsers))
 
 This will for example show a different message for Internet Explorer
 ```javascript
