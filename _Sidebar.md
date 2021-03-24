@@ -1,0 +1,1 @@
+https://github.com/browser-update/browser-update.wiki.git
