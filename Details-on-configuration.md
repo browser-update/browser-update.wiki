@@ -160,6 +160,6 @@ if (  function_exists( 'wpbu' ) )  {
 	add_action('wp_footer', 'wpbu2');
 } 
 ```
-
+**Note: You need to update this code each time plugin updates this section of code**
 **********************
 
