@@ -165,7 +165,10 @@ if (  function_exists( 'wpbu' ) )  {
  remove var_dump while I was testing the code. Just remove this line or comment out so it will not render anymore
 
 Change this
+
 ``var_dump($wpbu_js);``
+
+to
 
 ``//var_dump($wpbu_js);``
 
