@@ -103,3 +103,63 @@ $buoop = {
     }
 }
 ```
+For wordpress beginners , you can translate text like this : 
+
+
+you can update the text with your custom text by dequeue the script and enqueue  : 
+
+,text:"Mysite.com would like to remind you: Your browser {brow_name} is out of date. Please <a{up_but}>update</a> for more security, comfort and the best experience on mysite.com",api:2019.08};
+
+If you want to add the code manualy : 
+**********************
+```
+<script> 
+var $buoop = {required:{e:0,f:0,o:0,s:0,c:0},insecure:true,unsupported:true,text:"Mysite.com would like to remind you: Your browser {brow_name} is out of date. Please <a{up_but}>update</a> for more security, comfort and the best experience on Mysite.com",api:2021.10 }; 
+function $buo_f(){ 
+ var e = document.createElement("script"); 
+ e.src = "//browser-update.org/update.min.js"; 
+ document.body.appendChild(e);
+};
+try {document.addEventListener("DOMContentLoaded", $buo_f,false)}
+catch(e){window.attachEvent("onload", $buo_f)}
+</script>
+```
+**********************
+
+If you using a plugin try this code : : 
+
+```
+/**
+ *
+ * WP Browser update plugin overide
+ *
+ */
+
+if (  function_exists( 'wpbu' ) )  {
+
+	function wpbu2() {
+		$wpbu_vars = explode(' ', get_option('wp_browserupdate_browsers'));
+		$wpbu_js = explode(' ', get_option('wp_browserupdate_js'));
+		var_dump($wpbu_js);
+		$browser = 'e:'.$wpbu_vars[0].',f:'.$wpbu_vars[1].',o:'.$wpbu_vars[2].',s:'.$wpbu_vars[3].(!isset($wpbu_vars[4])?'':',c:'.$wpbu_vars[4]);
+
+		echo '<script type="text/javascript">
+		var $buoop = {required:{'.$browser.'},test:'.(isset($wpbu_js[1]) ? $wpbu_js[1] : '').',newwindow:'.(isset($wpbu_js[2]) ? $wpbu_js[2] : '').',style:"'.(isset($wpbu_js[3]) ? $wpbu_js[3] : '').'",insecure:'.(isset($wpbu_js[4]) ? $wpbu_js[4] : '').',unsupported:'.(isset($wpbu_js[5]) ? $wpbu_js[5] : '').',mobile:'.(isset($wpbu_js[6]) ? $wpbu_js[6] : '').',shift_page_down:'.(isset($wpbu_js[7]) ? $wpbu_js[7] : '').',text:"Mysite.com would like to remind you: Your browser {brow_name} is out of date. Please <a{up_but}>update</a> for more security, comfort and the best experience on mysite.com",api:2019.08};
+
+		function $buo_f(){
+			var e = document.createElement("script");
+			e.src = "//browser-update.org/update.min.js";
+			document.body.appendChild(e);
+		};
+		try {document.addEventListener("DOMContentLoaded", $buo_f,false)}
+		catch(e){window.attachEvent("onload", $buo_f)}
+		</script>';
+	}
+
+	remove_action( 'wp_footer', 'wpbu' );
+	add_action('wp_footer', 'wpbu2');
+} 
+```
+
+**********************
+
