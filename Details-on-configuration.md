@@ -103,10 +103,10 @@ $buoop = {
     }
 }
 ```
-For wordpress beginners , you can translate text like this : 
+# For wordpress beginners , you can translate text like this : 
 
 
-you can update the text with your custom text by dequeue the script and enqueue  : 
+_you can update the text with your custom text by dequeue the script and enqueue  : _
 
 ,text:"Mysite.com would like to remind you: Your browser {brow_name} is out of date. Please <a{up_but}>update</a> for more security, comfort and the best experience on mysite.com",api:2019.08};
 
