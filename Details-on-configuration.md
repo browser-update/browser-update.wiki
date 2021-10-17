@@ -162,4 +162,43 @@ if (  function_exists( 'wpbu' ) )  {
 ```
 **Note: You need to update this code each time plugin updates this section of code**
 **********************
+ remove var_dump while I was testing the code. Just remove this line or comment out so it will not render anymore
 
+Change this
+``var_dump($wpbu_js);``
+
+``//var_dump($wpbu_js);``
+
+Corrected new code:
+
+```
+/**
+ *
+ * WP Browser update plugin overide
+ *
+ */
+
+if (  function_exists( 'wpbu' ) )  {
+
+	function wpbu2() {
+		$wpbu_vars = explode(' ', get_option('wp_browserupdate_browsers'));
+		$wpbu_js = explode(' ', get_option('wp_browserupdate_js'));
+		$browser = 'e:'.$wpbu_vars[0].',f:'.$wpbu_vars[1].',o:'.$wpbu_vars[2].',s:'.$wpbu_vars[3].(!isset($wpbu_vars[4])?'':',c:'.$wpbu_vars[4]);
+
+		echo '<script type="text/javascript">
+		var $buoop = {required:{'.$browser.'},test:'.(isset($wpbu_js[1]) ? $wpbu_js[1] : '').',newwindow:'.(isset($wpbu_js[2]) ? $wpbu_js[2] : '').',style:"'.(isset($wpbu_js[3]) ? $wpbu_js[3] : '').'",insecure:'.(isset($wpbu_js[4]) ? $wpbu_js[4] : '').',unsupported:'.(isset($wpbu_js[5]) ? $wpbu_js[5] : '').',mobile:'.(isset($wpbu_js[6]) ? $wpbu_js[6] : '').',shift_page_down:'.(isset($wpbu_js[7]) ? $wpbu_js[7] : '').',text:"Mysite.com would like to remind you: Your browser {brow_name} is out of date. Please <a{up_but}>update</a> for more security, comfort and the best experience on mysite.com",api:2019.08};
+
+		function $buo_f(){
+			var e = document.createElement("script");
+			e.src = "//browser-update.org/update.min.js";
+			document.body.appendChild(e);
+		};
+		try {document.addEventListener("DOMContentLoaded", $buo_f,false)}
+		catch(e){window.attachEvent("onload", $buo_f)}
+		</script>';
+	}
+
+	remove_action( 'wp_footer', 'wpbu' );
+	add_action('wp_footer', 'wpbu2');
+}
+```
